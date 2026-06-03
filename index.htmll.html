@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Si Pencari Cuan</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#ffd6e0,#fff6b7);
+            text-align:center;
+            padding:50px;
+        }
+
+        .card{
+            background:white;
+            max-width:600px;
+            margin:auto;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        img{
+            width:150px;
+            border-radius:50%;
+            border:5px solid #ff69b4;
+        }
+
+        h1{
+            color:#ff1493;
+        }
+
+        .skill{
+            background:#ffe4e1;
+            padding:10px;
+            margin:10px;
+            border-radius:10px;
+        }
+
+        button{
+            background:#ff69b4;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#ff1493;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://i.ibb.co.com/tpCBD0m8/IMG-20260527-215958.jpg" alt="Foto Profil">
+
+        <h1>Halo, Saya Ayu 👋</h1>
+
+        <p>
+            Saya seorang pelajar dari smk plus al-farhan, saat ini saya duduk di kelas ll.2 dengan jurusan DKV (Desain Komunikasi Visual) saya bisa membuat sesuatu yang penuh warna dan cerita. membuat aplikasi, desain, atau sekadar coretan kecil,semua jadi cara saya untuk mengekspresikan diri 🎀✨. Di sini kamu bisa lihat project-project kecil saya yang saya buat dengan hati, semoga bisa bikin kamu tersenyum juga 💕..</p>
+: <b>"Error hari ini, sukses besok."</b>
+        </p>
+
+        <h2>Skill Andalan 😎</h2>
+
+        <div class="skill">canva</div>
+    <img src="https://i.ibb.co.com/0jvZZ2dJ/premium-potato-snacks-in-the-shape-of-a-crispy-saddle-with-a-combination-of-20260413-095813-0000.png"> 
+        <div class="skill">cap cut</div>
+        <div class="skill">corel draw</div>
+        <div class="skill">vidio grafi dan fotografi</div>
+        <button onclick="pesanLucu()">
+            Klik Untuk Motivasi
+        </button>
+    </div>
+
+    <script>
+        function pesanLucu(){
+            const motivasi = [
+                "Jangan menyerah! Bug juga capek dikejar.",
+                "Kalau kodenya jalan, jangan disentuh lagi!",
+                "Error adalah cara komputer mengajak ngobrol.",
+                "Ngoding itu seperti cinta, banyak coba-coba.",
+                "Tenang, programmer hebat juga pernah lupa titik koma."
+            ];
+
+            let random = Math.floor(Math.random() * motivasi.length);
+            alert(motivasi[random]);
+        }
+    </script>
+
+</body>
+</html>
